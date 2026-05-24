@@ -1,0 +1,29 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Build directories
+build/
+objs/
+*.d
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+n
